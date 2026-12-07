@@ -4,9 +4,9 @@
     ".NETnanoFramework,Version=v1.0": {
       "nanoFramework.Benchmark": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.20, 2.0.0-preview.20]",
-        "resolved": "2.0.0-preview.20",
-        "contentHash": "RWPE8FXZ8O5bFrk3puKxAk6pj+lS7WyqJxN1eoAczS2j6FTNdyGZuu6P1iIwGUD1lpYPrq5x3wWzI/nEaMLZQw=="
+        "requested": "[2.0.0-preview.21, 2.0.0-preview.21]",
+        "resolved": "2.0.0-preview.21",
+        "contentHash": "r3nEQS1bg8VotmG/zCHVB2C33u3BNZe7rxxI2xrV7QGHBGUfW+0HMGaHXkOKCvHInXHd9BKuZ2DCqabaHj8SOA=="
       },
       "nanoFramework.CoreLibrary": {
         "type": "Direct",
